@@ -115,7 +115,7 @@ with d1:
           </div>
           <div class="stat-row">
             <span class="stat-row-key">Train / Val / Test Split</span>
-            <span class="stat-row-val">70 / 15 / 15 %</span>
+            <span class="stat-row-val">80 / 10 / 10 %</span>
           </div>
         </div>
         """,
